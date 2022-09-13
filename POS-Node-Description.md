@@ -8,8 +8,8 @@
 
 ## 2.Suspend block production and redeem deposit MESH:
 
-* When the mortgage wallet calls the stop method in the pos deposit contract, the block generation will be suspended. After the suspension, the corresponding server smc node will no longer be selected as the block generation node. The parameter is the smc node wallet address. The user can pass tribe.getMiner() to get the node address;
-* After the user suspends block production, they need to wait for 20160 blocks (about 7 days) to call the removePosNode() method in the pos mortgage contract to redeem the pledged 500wMESH, and the parameter is the smc node wallet address;
+* When the deposit wallet calls the stop method in the pos deposit contract, the block generation will be suspended. After the suspension, the corresponding server smc node will no longer be selected as the block generation node. The parameter is the smc node wallet address. The user can pass tribe.getMiner() to get the node address;
+* After the user suspends block production, they need to wait for 20160 blocks (about 7 days) to call the removePosNode() method in the pos deposit contract to redeem the pledged 500wMESH, and the parameter is the smc node wallet address;
 * After the user actively suspends the block generation, the start method can be called to resume the block generation, and the parameter is the wallet address of the smc node;
 
 ## 3.User block miner nodes are blacked:
