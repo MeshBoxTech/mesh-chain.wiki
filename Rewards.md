@@ -16,7 +16,7 @@ Each epoch (30 blocks) of mesh chain will allocate 17580MESH list of relevant ro
 The following tables list the rewards factor distributed to challenger,target and witnesses :
 Witnesses Num | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | >=8
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Challenger | 1 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4
+Challenger Reward| 1 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4
 Target Reward | 0 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 3
 Witness Reward | 0 | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 1
 
