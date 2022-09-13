@@ -8,7 +8,7 @@ Installing on Ubuntu:
 	3）switch to the run directory
 		$ cd mesh-chain
     4）init the program
-           $ ./smc init genesis.json
+            $ ./smc init genesis.json
 	5）run the program
 		$ ./smc console
 
