@@ -7,6 +7,8 @@ Installing on Ubuntu:
 		$ tar -zxvf smc-linux-amd64.tar.gz
 	3）switch to the run directory
 		$ cd mesh-chain
+        4) init the program
+                $ ./smc init genesis.json
 	4）run the program
 		$ ./smc console
 
@@ -30,7 +32,7 @@ Installing on Ubuntu:
 	4）compile the source code
 		$ cd mesh-chain
 		$ make smc
-        5）init the program
+        56）init the program
 		$ ./build/bin/smc init genesis.json
 	6）run the program
 		$ ./build/bin/smc console
