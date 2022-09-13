@@ -19,6 +19,10 @@ If any error happens during the compiling and prompt message shows " lacking of 
 	
         $ xcode-select --install
 
-5） startup
+5） init 
+	
+        $ build/bin/smc init genesis.json
+
+6） startup
 	
         $ build/bin/smc console
