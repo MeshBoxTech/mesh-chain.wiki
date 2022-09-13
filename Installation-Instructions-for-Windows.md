@@ -17,7 +17,6 @@ Installing on Windows：
 		c:\Users\xxx> choco install git
 		c:\Users\xxx> choco install golang 
 		c:\Users\xxx> choco install mingw
-
 	3）Set environment variables {GOPATH} of golang：
 		c:\Users\xxx> mkdir {GOPATH}
 		c:\Users\xxx> set "GOPATH={GOPATH}"
