@@ -30,7 +30,7 @@ Installing on Windows：
 	5）compile source code：
 		...\MeshBoxTech> cd mesh-chain
 		...\MeshBoxTech> go install -v ./cmd/...
-        6）ini the program：
+    6）ini the program：
 		c:\Users\xxx>smc init genesis.json
 	7）run the program：
 		c:\Users\xxx>smc console
