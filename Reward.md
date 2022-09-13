@@ -17,6 +17,15 @@ mesh chain generates a block every 30 seconds, and each block rewards 114MESH to
 Each epoch (30 blocks) of mesh chain will allocate 17580MESH list of relevant role nodes in the current epoch that successfully completed the pom challenge, including challenger, target, witness,and the rewards is halved every two years too.
 
 
+Witnesses Num | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | >=8
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Challenger | 1 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4
+Target Reward | 0 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 3
+Witness Reward | 0 | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 1
+
+
+
+
 
 
 
