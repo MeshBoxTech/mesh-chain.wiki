@@ -12,7 +12,7 @@
 * After the user suspends block production, they need to wait for 20160 blocks (about 7 days) to call the removePosNode() method in the pos deposit contract to redeem the pledged 500wMESH, and the parameter is the smc node wallet address;
 * After the user actively suspends the block generation, the start method can be called to resume the block generation, and the parameter is the wallet address of the smc node;
 
-## 3.User block miner nodes are blacked:
+## 3.User block miner node are blacked:
 
 * After the user node is running unstable or the block with error is blacked by the substitute, the node needs to wait for 2880 blocks (about 24 hours) before the user can resume the block, the method of restoring the block and the method of actively suspending the block. Same;
 * During the period of node blackout, the deposited mesh cannot be redeemed;
