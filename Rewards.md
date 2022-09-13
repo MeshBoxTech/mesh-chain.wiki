@@ -2,8 +2,8 @@
 Reward Type | Percentage | MESH per Epoch
 -- | -- | --
 PoM Challenger | 62.90% | 12,566
-PoM Challengee(Target) | 5.02% | 1,003
-Witnesses | 20.08% | 4,011
+PoM Target | 5.02% | 1,003
+PoM Witnesses | 20.08% | 4,011
 Consensus Group | 12% | 2,397(114 per block)
 Total | 100% | 19,977
 
