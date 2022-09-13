@@ -5,7 +5,9 @@ Installing on Windows：
         1）download the binary file from http://
         2）decompress the file "smc-windows-4.0-amd64.zip" and and extract it to "c:\Users\xxx"
         3）start the cmd window
-        4）run the program
+        4）init the program
+		c:\Users\xxx> smc init genesis.json 
+        5）run the program
 		c:\Users\xxx> smc console
 
 2）Install by using source code
@@ -28,5 +30,7 @@ Installing on Windows：
 	5）compile source code：
 		...\MeshBoxTech> cd mesh-chain
 		...\MeshBoxTech> go install -v ./cmd/...
-	6）run the program：
+        6）ini the program：
+		c:\Users\xxx>smc init genesis.json
+	7）run the program：
 		c:\Users\xxx>smc console
