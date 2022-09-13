@@ -1,4 +1,4 @@
-## MESH rewards are divided into two parts:
+## MESH rewards are divided into some parts:
 Reward Type | Percentage | MESH per Epoch
 -- | -- | --
 PoM Challenger | 62.90% | 12,566
